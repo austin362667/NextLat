@@ -12,3 +12,5 @@ env/
 venv/ 
 wandb/
 .venv/
+# Local Qwen NextLat runs
+/output/
